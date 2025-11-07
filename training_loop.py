@@ -2,6 +2,11 @@ import torch
 from taylor_sobolev_utils import estimate_gradient, get_jacobian
 from PIL import Image
 from torch.utils.data import Dataset
+
+# For FSDP
+# import torch.distributed as dist
+# from torch.utils.data.distributed import DistributedSampler
+
 class CifarDataset(Dataset):
     def __init__(self, data, targets, transform):
         self.data = data
